@@ -4077,3 +4077,16 @@ https://github.com/ricardojoserf/NativeDump/blob/01d8cd17f31f51f5955a38e85cd3c83
 https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4743
 https://microsoft.github.io/Threat-Matrix-for-Kubernetes/techniques/Sidecar%20Injection/
 https://web.archive.org/web/20210701042336/https://github.com/afwu/PrintNightmare
+https://cloud.google.com/blog/topics/threat-intelligence/evolution-of-fin7/
+https://app.any.run/tasks/69c5abaa-92ad-45ba-8c53-c11e23e05d04/
+https://man7.org/linux/man-pages/man2/personality.2.html
+https://cloud.google.com/blog/topics/threat-intelligence/alphv-ransomware-backup/
+https://research.checkpoint.com/2023/rhadamanthys-v0-5-0-a-deep-dive-into-the-stealers-components/
+https://github.com/EvotecIT/TheDashboard/blob/481a9ce8f82f2fd55fe65220ee6486bae6df0c9d/Examples/RunReports/PingCastle.ps1
+https://cloud.google.com/blog/topics/threat-intelligence/cybercriminals-weaponize-fake-ai-websites
+https://github.com/pr0xylife/Pikabot/blob/fc58126127adf0f65e78f4eec59675523f48f086/Pikabot_22.12.2023.txt
+https://docs.aws.amazon.com/IAM/latest/APIReference/API_DeleteSAMLProvider.html
+https://posts.specterops.io/the-tale-of-settingcontent-ms-files-f1ea253e4d39
+https://support.microsoft.com/en-us/office/data-security-and-python-in-excel-33cc88a4-4a87-485e-9ff9-f35958278327
+https://news.sophos.com/en-us/2024/08/07/sophos-mdr-hunt-tracks-mimic-ransomware-campaign-against-organizations-in-india/
+https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/send-mailmessage?view=powershell-7.4
